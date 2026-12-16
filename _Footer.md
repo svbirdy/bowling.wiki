@@ -1,1 +1,1 @@
-Automatisch erzeugt aus [docs/handbuch](../tree/main/docs/handbuch) (Stand 92d28e0). Änderungen bitte dort vornehmen: Bearbeitungen im Wiki werden bei der nächsten Veröffentlichung überschrieben.
+Automatisch erzeugt aus [docs/handbuch](../tree/main/docs/handbuch) (Stand d145b28). Änderungen bitte dort vornehmen: Bearbeitungen im Wiki werden bei der nächsten Veröffentlichung überschrieben.
